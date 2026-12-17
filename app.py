@@ -6,6 +6,6 @@ st.title("SmartFarm P7 — цифровая модель")
 st.markdown("Интерактивная модель вертикальной фермы (М1–М4).")
 
 st.iframe(
-    "https://ваш-логин.github.io/smartfarm-p7/",  # ссылка из маршрута 1
+    "https://marikovy.github.io/",
     height=900,
 )
